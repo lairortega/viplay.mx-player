@@ -28,3 +28,4 @@ Sube los 3 archivos estáticos (`index.html`, `styles.css`, `player.js`) a `publ
 podman build -t viplay-player -f Containerfile .
 podman run -d --name viplay-player -p 5174:5174 viplay-player
 ```
+
